@@ -1,0 +1,79 @@
+.elegant-footer {
+  padding: 3rem 0 0 0;
+  background-color: var(--color-foreground);
+  color: var(--color-background);
+  position: relative;
+  margin-top: auto;
+}
+
+.footer-content-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 2rem;
+  padding: 0 2rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer-brand .logo-initial {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
+
+.footer-copyright {
+  font-size: 0.85rem;
+  opacity: 0.7;
+  margin: 0;
+}
+
+/* Ticker Animation */
+.footer-ticker-wrapper {
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 0.75rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.1);
+}
+
+.footer-ticker-content {
+  display: inline-flex;
+  animation: tickerScroll 30s linear infinite;
+}
+
+.ticker-item {
+  font-size: 0.9rem;
+  padding: 0 1rem;
+}
+
+.ticker-item strong {
+  font-family: var(--font-heading);
+  margin-right: 0.25rem;
+  font-weight: 600;
+  color: var(--color-foreground);
+}
+
+.ticker-separator {
+  padding: 0 1rem;
+  opacity: 0.5;
+}
+
+@keyframes tickerScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); } 
+  /* -50% because we duplicated the content inside to make it seamless */
+}
+
+@media (max-width: 768px) {
+  .footer-content-container {
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: center;
+  }
+}

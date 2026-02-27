@@ -1,0 +1,107 @@
+:root {
+  /* Pastel Palette */
+  --color-primary: #B5C9C3; /* Pastel Sage Green */
+  --color-secondary: #E3D1D1; /* Pastel Dusty Rose */
+  --color-tertiary: #EBD8B7; /* Pastel Warm Sand */
+  --color-background: #FDFBF7; /* Soft Cream */
+  --color-foreground: #2D3142; /* Dark Muted Slate */
+  
+  --color-primary-hover: #9BB0AA;
+  --color-secondary-hover: #D1BDBD;
+  
+  /* Bootstrap Overrides */
+  --bs-primary: var(--color-primary);
+  --bs-secondary: var(--color-secondary);
+  --bs-tertiary: var(--color-tertiary);
+  --bs-body-bg: var(--color-background);
+  --bs-body-color: var(--color-foreground);
+  --bs-primary-rgb: 181, 201, 195;
+  --bs-secondary-rgb: 227, 209, 209;
+  --bs-tertiary-rgb: 235, 216, 183;
+
+  /* Typography */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Outfit', sans-serif;
+  
+  /* Layout & Spacing Defaults */
+  --border-radius-pill: 50px;
+  --border-radius-card: 16px;
+  --box-shadow-soft: 0 8px 30px rgba(45, 49, 66, 0.05);
+  --box-shadow-hover: 0 12px 40px rgba(45, 49, 66, 0.08);
+  --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Base Reset Extention */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--color-foreground);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+a {
+  color: var(--color-foreground);
+  text-decoration: none;
+  transition: var(--transition-smooth);
+}
+
+a:hover {
+  color: var(--color-primary);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--border-radius-card);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary-hover);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+.delay-100 { animation-delay: 100ms; }
+.delay-200 { animation-delay: 200ms; }
+.delay-300 { animation-delay: 300ms; }
+
+/* Selection */
+::selection {
+  background: var(--color-primary);
+  color: var(--color-foreground);
+}

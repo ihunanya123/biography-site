@@ -1,0 +1,45 @@
+.page-awards {
+  padding-top: 80px;
+}
+
+#awards-hero {
+  padding: 4rem 0 !important;
+}
+
+.award-card {
+  background-color: var(--color-background);
+  border-radius: var(--border-radius-card);
+  padding: 2rem;
+  box-shadow: var(--box-shadow-soft);
+  transition: var(--transition-smooth);
+  position: relative;
+  overflow: hidden;
+  border-top: 4px solid var(--color-primary);
+}
+
+.award-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--box-shadow-hover);
+}
+
+.award-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--color-foreground);
+}
+
+.award-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+  color: var(--color-foreground);
+}
+
+.award-card p:last-child {
+  margin-bottom: 0;
+}
